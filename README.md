@@ -1,4 +1,25 @@
-<table>
+# 🧮 My Calculator
+
+Une application de calculatrice développée avec **Android Studio** en langage **Java**. 
+Elle permet d'effectuer des opérations mathématiques de base ainsi que des calculs avancés avec une interface moderne et intuitive.
+
+## ✨ Fonctionnalités
+- Opérations de base (Addition, Soustraction, Multiplication, Division).
+- Gestion des nombres décimaux (point).
+- Bouton pourcentage (`%`).
+- Bouton pour effacer (`C`) et supprimer un caractère (`DEL`).
+- Affichage de l'opération en cours et du résultat.
+- Gestion des erreurs (comme la division par zéro).
+
+## 🛠️ Technologies utilisées
+- **Langage :** Java
+- **IDE :** Android Studio
+- **Interface :** XML Layouts (Fragments)
+
+## 📸 Screenshots
+
+*Voici quelques captures d'écran de l'application :*
+
   <tr>
     <td align="center"><img src="https://github.com/user-attachments/assets/85c0edd0-390b-4a01-b1ed-cd768789bf93" width="200" alt="Authentification"><br><b>Authentification</b></td>
     <td align="center"><img src="https://github.com/user-attachments/assets/4d1e6003-1061-4ec3-9c63-30fc0119c257" width="200" alt="Calcul Standard"><br><b>Calcul Standard</b></td>
