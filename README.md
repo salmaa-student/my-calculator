@@ -1,33 +1,12 @@
-# 🎬 Project Authenti Menu ToDo Liste Cartes Movies
-
-Une application complète développée avec **Flutter** et **Dart**.
-Elle permet de gérer l'authentification, un menu interactif, une To-Do List, et un catalogue de films (Movies) avec une interface moderne et intuitive.
-
-## ✨ Fonctionnalités
-- Authentification (Login et gestion des utilisateurs).
-- Menu de navigation fluide.
-- Gestion des tâches (To-Do List).
-- Affichage et catalogue des cartes de films (Movies).
-
-## 🛠️ Technologies utilisées
-- **Langage :** Dart
-- **Framework :** Flutter
-- **IDE :** Android Studio
-- **Versioning :** Git & GitHub
-
-## 📸 Screenshots
-
-*Voici quelques captures d'écran de l'application :*
 <table>
   <tr>
-    <td align="center"><img src="https://github.com/user-attachments/assets/c07175e1-7b9e-46f4-b266-2a0b8d8031c2" width="250" alt="Page Login"><br><b>Page Login</b></td>
-    <td align="center"><img src="https://github.com/user-attachments/assets/be0ef19d-1bf4-4561-b909-079dbb1d0456" width="250" alt="Authentification"><br><b>Authentification</b></td>
+    <td align="center"><img src="https://github.com/user-attachments/assets/85c0edd0-390b-4a01-b1ed-cd768789bf93" width="200" alt="Authentification"><br><b>Authentification</b></td>
+    <td align="center"><img src="https://github.com/user-attachments/assets/4d1e6003-1061-4ec3-9c63-30fc0119c257" width="200" alt="Calcul Standard"><br><b>Calcul Standard</b></td>
+    <td align="center"><img src="https://github.com/user-attachments/assets/3afe36d5-b9e0-49e6-a253-53ca4aa7be3a" width="200" alt="Calcul Scientifique"><br><b>Calcul Scientifique</b></td>
   </tr>
   <tr>
-    <td align="center"><img src="https://github.com/user-attachments/assets/c72ec2df-ae76-487b-b436-408b455ce03e" width="250" alt="Menu Principal"><br><b>Menu Principal</b></td>
-    <td align="center"><img src="https://github.com/user-attachments/assets/41e95638-cf03-40fe-b884-173a3ad4cf97" width="250" alt="Cartes Movies"><br><b>Cartes Movies</b></td>
-  </tr>
-  <tr>
-    <td align="center" colspan="2"><img src="https://github.com/user-attachments/assets/ac0f4e78-4704-4aa3-8d05-05a355b56990" width="250" alt="Page ToDoList"><br><b>Page ToDoList</b></td>
+    <td align="center"><img src="https://github.com/user-attachments/assets/cccbfec3-f7fd-450c-8eec-1b050aaee455" width="200" alt="Graphe 2"><br><b>Graphique 2</b></td>
+    <td align="center"><img src="https://github.com/user-attachments/assets/b451d61d-c9e1-4515-89c0-42f6aa45b084" width="200" alt="Graphe 1"><br><b>Graphique 1</b></td>
+    <td align="center"><img src="https://github.com/user-attachments/assets/b18cba84-8338-4367-b270-97c71d59f211" width="200" alt="Scientifique 2"><br><b>Scientifique 2</b></td>
   </tr>
 </table>
