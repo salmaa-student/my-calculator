@@ -18,7 +18,6 @@ Elle permet d'effectuer des opérations mathématiques de base ainsi que des cal
 
 ## 📸 Screenshots
 
-*Voici quelques captures d'écran de l'application :*
 
   <table>
   <tr>
